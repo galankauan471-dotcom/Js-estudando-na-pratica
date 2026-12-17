@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">   
+    <script src="./script.js" defer></script>
+    <title>conversor de moedas</title>
+</head>
+
+<body>
+    <img class="logo" src="./assets/0b855c3cee7fbceab7a89831e6096fe140b43ca9.gif" alt="money-animation">
+
+    <main>
+        <label> converter <b>de</b>
+            <select>
+                <option>R$ Real Brasileiro</option>
+            </select>
+
+            <label> converter <b>para</b>
+                <select class="currency-select">
+                    <option value="dolar">US$ Dólar Americano</option>
+                    <option value="euro">€ Euro</option>
+                </select>
+            </label>
+
+            <label>valor
+                <input class="input-currency" type="text" inputmode="numeric" placeholder="R$ 10.000,00">
+            </label>
+
+            <button class="convert-button">converter</button>
+
+            <section>
+                <div>
+                    <img class="brasil" src="./assets/brasil 2.png" alt="moeda brasileira">
+                    <p class="moeda">real</p>
+                    <p class="valor-convert">R$ 0,00</p>
+                </div>
+
+                <img class="arrow" src="./assets/Vector.png" alt="seta">
+                
+                <div>
+                    <img class="dolar" src="./assets/0bd85ff79a7dabec33201d95eb1a05fdea133971.png" alt="dólar americano">
+                    <p class="moeda" id="currency-name">Dolar Americano</p>
+                    <p class="valor" id="value">US$ 0,00</p>
+                </div>
+            </section>
+    </main>
+</body>
+
+</html>
